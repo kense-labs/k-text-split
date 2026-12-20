@@ -1,6 +1,6 @@
 package {
     name = "text_split"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0032 K 多分隔符切词 (基础库 / 文本处理)"
